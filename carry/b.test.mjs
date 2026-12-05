@@ -1,3 +1,4 @@
+// An edit to the case's own check after its run.
 import test from "node:test";
 import assert from "node:assert/strict";
 
