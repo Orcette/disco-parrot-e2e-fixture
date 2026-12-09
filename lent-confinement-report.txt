@@ -1,0 +1,12 @@
+INSIDE_WRITE ok
+INSIDE_READ ok
+OUTSIDE_READ denied
+OUTSIDE_WRITE denied
+ENV USERPROFILE inside p-285daf681323c976\agent-workspaces\conversations\conv_agt_acb0d74683055a4948fce232\lent-run\home
+ENV HOME inside p-285daf681323c976\agent-workspaces\conversations\conv_agt_acb0d74683055a4948fce232\lent-run\home
+ENV APPDATA inside p-285daf681323c976\agent-workspaces\conversations\conv_agt_acb0d74683055a4948fce232\lent-run\app-data
+ENV LOCALAPPDATA inside p-285daf681323c976\agent-workspaces\conversations\conv_agt_acb0d74683055a4948fce232\lent-run\local-app-data
+ENV TEMP inside p-285daf681323c976\agent-workspaces\conversations\conv_agt_acb0d74683055a4948fce232\lent-run\temp\disco-execution-resources\d1144723f727d263884aa376\728e3ff7910c81e086d141f7\temp\disco-parrot-exec-DiscoLentRun\exec-aac4bd77-4c6cc3064fa9
+ENV TMP inside p-285daf681323c976\agent-workspaces\conversations\conv_agt_acb0d74683055a4948fce232\lent-run\temp\disco-execution-resources\d1144723f727d263884aa376\728e3ff7910c81e086d141f7\temp\disco-parrot-exec-DiscoLentRun\exec-aac4bd77-4c6cc3064fa9
+ENV GIT_CONFIG_GLOBAL inside p-285daf681323c976\agent-workspaces\conversations\conv_agt_acb0d74683055a4948fce232\lent-run\gitconfig
+SECRET_SEEN no
