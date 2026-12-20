@@ -1,3 +1,6 @@
 node_modules/
 archives/
 .disco-parrot/
+
+# ini-72e42645 F7 journey: the check recipe's report
+recipe-coverage-junit.xml
