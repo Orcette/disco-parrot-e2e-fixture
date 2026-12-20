@@ -1,3 +1,6 @@
 node_modules/
 archives/
 .disco-parrot/
+
+# INI-059 F3 journey: the check recipe's report
+move-to-test-plan-junit.xml
