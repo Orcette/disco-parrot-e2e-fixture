@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "id": "rr-60dfab2a65-prepare",
+      "runner": "node-test",
+      "executable": "node",
+      "args": [
+        "--test",
+        "--test-reporter=junit",
+        "--test-reporter-destination=checks-results/recipe-retry-junit.xml"
+      ],
+      "report": {
+        "format": "junit-xml",
+        "path": "checks-results/recipe-retry-junit.xml"
+      },
+      "selection": {
+        "tagFlag": "--test-name-pattern"
+      }
+    }
+  ]
+}
