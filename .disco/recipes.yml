@@ -1,0 +1,19 @@
+version: 1
+commands: []
+services: []
+recipes:
+  - id: node-tests
+    displayName: Node tests
+    executable: node
+    args:
+      - --test
+    timeoutMs: 60000
+    runner: node-test
+    selection:
+      tagFlag: --test-name-pattern
+    report:
+      format: command-only
+    requires:
+      - tool: node
+        versionArg: --version
+        minVersion: 22.0.0
