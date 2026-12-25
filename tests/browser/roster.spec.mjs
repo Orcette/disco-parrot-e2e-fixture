@@ -7,6 +7,11 @@ test("the roster lists the seeded members", async ({ page }) => {
   await expect(rows.first()).toContainText("Ada Lovelace");
 });
 
+test("@disco:tc-f3456a16 the roster tab title reads Team Roster", async ({ page }) => {
+  await page.goto("/");
+  await expect(page).toHaveTitle("Team Roster");
+});
+
 test("a person adds a member from the form", async ({ page }) => {
   await page.goto("/");
   const form = page.getByRole("form", { name: "Add member" });
