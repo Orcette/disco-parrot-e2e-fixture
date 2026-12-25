@@ -1,6 +1,6 @@
 import { expect, test } from "./fixtures.mjs";
 
-test("the roster tab title reads Team Roster", async ({ page }) => {
+test("the roster tab title reads Team Roster @disco:tc-37494a47", async ({ page }) => {
   await page.goto("/");
   await expect(page).toHaveTitle("Team Roster");
 });
