@@ -1,3 +1,4 @@
+// An own-check edit after the session's run.
 import test from "node:test";
 import assert from "node:assert/strict";
 
