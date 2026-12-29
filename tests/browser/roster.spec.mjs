@@ -15,3 +15,8 @@ test("a person adds a member from the form", async ({ page }) => {
   await form.getByRole("button", { name: "Add member" }).click();
   await expect(page.getByRole("row", { name: /Katherine Johnson/ })).toBeVisible();
 });
+
+test("the roster tab title reads Team Roster", async ({ page }) => {
+  await page.goto("/");
+  await expect(page).toHaveTitle("Team Roster");
+});
