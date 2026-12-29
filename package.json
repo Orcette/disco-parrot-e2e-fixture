@@ -3,6 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": { "start": "node src/cli.mjs" },
-  "engines": { "node": ">=22" }
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "build": "node --check src/cli.mjs",
+    "check": "node --check src/missing.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
 }
