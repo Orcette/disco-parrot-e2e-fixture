@@ -4,7 +4,7 @@ title: Page c
 
 This is page c.
 
-Page c says one.
+Page c says two.
 
 This line stays.
 
