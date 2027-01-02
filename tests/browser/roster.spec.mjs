@@ -16,7 +16,8 @@ test("a person adds a member from the form", async ({ page }) => {
   await expect(page.getByRole("row", { name: /Katherine Johnson/ })).toBeVisible();
 });
 
-test("the browser tab title is Team Roster", async ({ page }) => {
+test("the browser tab title is Team Roster @disco:tc-4d27062a", async ({ page }, testInfo) => {
   await page.goto("/");
   await expect(page).toHaveTitle("Team Roster");
+  await testInfo.attach("roster-tab-title", { body: await page.screenshot(), contentType: "image/png" });
 });
